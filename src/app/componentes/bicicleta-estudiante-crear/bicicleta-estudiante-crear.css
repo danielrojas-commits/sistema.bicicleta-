@@ -1,39 +1,43 @@
-/* Estilo general */
-.container {
-	max-width: 600px;
+/* General page and title styling */
+h2, h4 {
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 1rem 1.5rem;
+  border-radius: 0.5rem;
+  display: inline-block;
 }
 
-/* Elementos de lista */
+/* Base card styling for forms and success message */
+.card {
+  background-color: rgba(248, 249, 250, 0.85) !important;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Styling for the list of existing bikes */
 .bici-item {
-	transition: all 0.2s ease-in-out;
+  transition: background-color 0.2s ease;
 }
 
 .bici-item:hover {
-	background-color: #f8f9fa;
-	transform: scale(1.02);
+  background-color: rgba(0, 0, 0, 0.05);
+  cursor: pointer;
 }
 
-/* Bicicleta seleccionada visualmente */
 .bici-item.selected {
-	background-color: #fff3cd; /* Amarillo pastel accesible */
-	border-left: 5px solid #ffc107;
-	font-weight: 600;
+  background-color: #cfe2ff; /* Bootstrap's primary-bg-subtle */
+  border-color: #9ec5fe; /* Bootstrap's primary-border-subtle */
+  color: #084298; /* Bootstrap's primary-text-emphasis */
 }
 
-/* Transiciones suaves */
-.bici-item,
-button {
-	transition: background-color 0.2s ease, transform 0.2s ease;
-}
-
-/* Colores accesibles */
-.btn-primary {
-	background-color: #007bff;
-	border: none;
-}
-
-.btn-success {
-	background-color: #28a745;
-	border: none;
+/* QR Generator Section */
+.qr-generator-card {
+    background-color: rgba(248, 249, 250, 0.85);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 

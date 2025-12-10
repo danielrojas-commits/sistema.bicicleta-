@@ -8,7 +8,6 @@ export class AuthGuard implements CanActivate {
 
   canActivate(): boolean {
     if (this.auth.isLoggedIn()) return true;
-    // No autenticado -> redirigir al login
     this.router.navigate(['/login-acceso']);
     return false;
   }

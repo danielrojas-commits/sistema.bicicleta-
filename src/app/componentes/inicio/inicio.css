@@ -11,6 +11,7 @@
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 0.75rem;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  min-height: 280px; 
 }
 
 .hover-card {
@@ -61,9 +62,8 @@
   font-weight: 500;
 }
 
-/* Estilo para el botón de cerrar sesión en la esquina */
 .logout-btn {
-  width: auto; /* no forzar 100% */
+  width: auto; 
   padding: 0.35rem 0.7rem;
   font-size: 0.9rem;
   border-radius: 0.5rem;

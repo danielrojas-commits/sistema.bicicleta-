@@ -1,12 +1,16 @@
-.container {
-  max-width: 900px;
+.title-background {
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 1rem 1.5rem;
+  border-radius: 0.5rem;
+  display: inline-block;
 }
 
-.table {
-  border-radius: 8px;
-  overflow: hidden;
-}
-
-button {
-  font-weight: 500;
+.table-container {
+  background-color: rgba(248, 249, 250, 0.85);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.75rem;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
